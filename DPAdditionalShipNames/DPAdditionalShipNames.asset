@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Manifest:
     UniqueName: DPAdditionalShipNames
-    Version: 1.0.0
+    Version: 1.1.0
     DisplayName: Additional Ship Names
     Description: Adds additional random names for the player's ship in the character
       creator
@@ -23,7 +23,7 @@ MonoBehaviour:
     HomePage: https://www.nexusmods.com/warhammer40kroguetrader/mods/192
     Dependencies:
     - Name: MicroPatches
-      Version: 1.17
+      Version: 1.2.0
   Settings:
     RelativeThumbnailPath: 
     WorkshopDescription: 
